@@ -9,8 +9,8 @@ Sistem Informasi Manajemen Restoran Nusantara dibangun menggunakan bahasa pemrog
 * **Nama** : Dede Yudha Nersanto
 * **NIM** : 051406571
 * **UPBJJ UT** : Jakarta
-* **Program Studi** : Sistem Informasi / Teknik Informatika
-* **Mata Kuliah** : Pemrograman Berbasis Objek / Desktop
+* **Program Studi** : Sistem Informasi 
+* **Mata Kuliah** : Pemrograman Berbasis Desktop
 
 ---
 
